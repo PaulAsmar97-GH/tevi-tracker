@@ -45,7 +45,7 @@ Otherwise the next restart and sync put it back to Coming Soon on the public map
 ## Settings (never committed)
 
 Connect Cloud (Content Settings > Environment > Secrets) holds:
-- `TRACKER_USER` and `TRACKER_PASS`: the shared login. Change the default, which is in this repository's history.
+- `TRACKER_USER` and `TRACKER_PASS`: the shared login. Always set them here.
 - `ARC_SYNC_ENABLED=true`, `ARC_CLIENT_ID` and `ARC_CLIENT_SECRET`: the ArcGIS sync.
 
 Copies are in the HNTB password manager.
