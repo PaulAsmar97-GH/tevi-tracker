@@ -10,7 +10,13 @@ charger in and near Tennessee. It also:
 - **Live:** https://hntboh-tevi-tracker.share.connect.posit.cloud/ (Posit Connect Cloud, organization HNTB
   Tech; sign in with the shared login). A push to `main` on the repository Connect Cloud watches redeploys
   and restarts the app.
-- **Full documentation:** `TN_TEVI_Tracker_Technical_Handover.pdf` in the project's handover folder.
+- **ArcGIS Online:** the app writes to *TEVI Creditable - Tracker (editable)* (*Feature layer (hosted, view)*),
+  a view of *Existing AFC-Creditable Chargers* (*Feature layer (hosted)*), which TDOT's public map reads. It signs
+  in with the *Application* item *TEVI Tracker - ArcGIS sync*, and reads Robert Evans's public
+  *AltFuelCorridors_R1to8_WGS84 Public View* for the AFC overlay.
+- **Handover folder:** `K:\Other IIJA States\Tennessee TEVI\Handover_TN_TEVI_Tracker`. It holds the guide
+  (`TN_TEVI_Tracker_Technical_Handover.pdf`), the slides, the scripts, and `Coming Soon Tracker App - TN`: a working
+  copy of this repository with `.Renviron` (sync off) and TDOT's reference files.
 
 ## The one rule
 
@@ -52,12 +58,17 @@ Copies are in the HNTB password manager.
 
 ## Run it on your PC
 
+Work in the handover folder's working copy (open it in VS Code), or in your own clone:
+
 ```powershell
-cd "<your clone>\tevi-tracker"
+cd "<handover folder>\Coming Soon Tracker App - TN"     # or your own clone
+git pull
 Rscript -e "shiny::runApp(launch.browser = TRUE)"
 ```
 
-Without `.Renviron` the sync is off, so a local run cannot change the public map.
+With the sync off (`ARC_SYNC_ENABLED=false`, as in the handover copy, or no `.Renviron`), a local run cannot change
+the public map. The handover folder is shared, so one person edits at a time. If Git reports "dubious ownership" on
+the network drive, run the `git config --global --add safe.directory` line it prints.
 
 ## Change stations with GitHub Copilot
 
