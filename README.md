@@ -40,6 +40,7 @@ Otherwise the next restart and sync put it back to Coming Soon on the public map
 | `manifest.json` | R packages for Connect Cloud (regenerate after adding a package) |
 | `.github/copilot-instructions.md` | Rules GitHub Copilot follows in this repository |
 | `.github/skills/` | Copilot skills: `/find-tn-station`, `/add-tn-station`, `/update-tn-station`, `/remove-tn-station` and `/deploy-tn-tracker` |
+| `DEVELOPMENT_CONTEXT.md` | How and why the app was built: timeline, design decisions, points that took time |
 
 | `data_source` | Shown as | On TDOT's public map |
 |---|---|---|

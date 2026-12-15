@@ -11,6 +11,7 @@
   two ArcGIS Online layers that TDOT's public web map shows. The sync deletes everything in both layers and
   adds it again from the CSV plus the app's current confirmations.
 - Full documentation: `TN_TEVI_Tracker_Technical_Handover.pdf` in the project's handover folder.
+- How and why it was built: `DEVELOPMENT_CONTEXT.md`. Read it before a larger change.
 
 ## Files
 - `app.R` is the whole app (about 1,800 lines). Find these by name:
