@@ -7,8 +7,9 @@ charger in and near Tennessee. It also:
 - publishes the Coming Soon and Open creditable stations to the two ArcGIS Online layers behind TDOT's
   public TEVI map
 
-- **Live:** Posit Connect Cloud, organization HNTB Tech. A push to `main` on the repository Connect Cloud
-  watches redeploys and restarts the app.
+- **Live:** https://hntboh-tevi-tracker.share.connect.posit.cloud/ (Posit Connect Cloud, organization HNTB
+  Tech; sign in with the shared login). A push to `main` on the repository Connect Cloud watches redeploys
+  and restarts the app.
 - **Full documentation:** `TN_TEVI_Tracker_Technical_Handover.pdf` in the project's handover folder.
 
 ## The one rule
